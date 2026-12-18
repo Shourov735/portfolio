@@ -1,12 +1,14 @@
 import { getContent } from "@/lib/content"
 import { ScrollReveal } from "@/components/scroll-reveal"
 import type { EducationItem } from "@/lib/types"
+import { BackgroundTerms } from "@/components/background-terms"
 
 export function Education({ items: initialItems }: { items?: EducationItem[] } = {}) {
   const items = initialItems || getContent().education
 
   return (
     <section className="section bg-[var(--color-surface-muted)]/72" id="education">
+      <BackgroundTerms terms={["bit", "byte", "char", "int", "io", "os", "mem", "core"]} />
       <div className="container-main">
         <ScrollReveal>
           <div className="section-heading">

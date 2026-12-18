@@ -6,6 +6,7 @@ import Link from "next/link"
 import { slugify } from "@/lib/blog-utils"
 import { ScrollReveal } from "@/components/scroll-reveal"
 import type { ProjectCardSummary } from "@/lib/types"
+import { BackgroundTerms } from "@/components/background-terms"
 
 const ORDERED_CATEGORIES = ["All", "Web", "Systems", "Mobile", "Open Source", "Algorithms"]
 const FLAGSHIP_TITLES = new Set(["Nabodigonto", "InsideJibon", "ARVAANA"])
@@ -48,6 +49,7 @@ export function Projects({
 
   return (
     <section className="section bg-[var(--color-surface-muted)]/72" id="projects">
+      <BackgroundTerms terms={["app", "code", "dev", "git", "push", "pull", "tag", "sdk"]} />
       <div className="container-main">
         <ScrollReveal>
           <div className="section-heading">

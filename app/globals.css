@@ -63,6 +63,12 @@
 
 body {
   background-color: var(--color-bg);
+  background-image: radial-gradient(
+    circle,
+    color-mix(in srgb, var(--color-primary) 16%, transparent) 1px,
+    transparent 1.5px
+  );
+  background-size: 28px 28px;
   color: var(--color-text);
   font-family: var(--font-sans);
   font-feature-settings: "ss01", "cv02", "cv11";
@@ -96,7 +102,44 @@ h6 {
 }
 
 .section {
+  position: relative;
   padding: 96px 0;
+}
+
+.section > .container-main {
+  position: relative;
+  z-index: 1;
+}
+
+/* Decorative dot-grid companion: faint software terms at section edges. */
+.bg-terms {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+}
+
+.bg-term {
+  position: absolute;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  color: color-mix(in srgb, var(--color-primary) 16%, transparent);
+}
+
+.bg-term-hero {
+  color: color-mix(in srgb, var(--color-primary) 12%, transparent);
+}
+
+@media (max-width: 760px) {
+  .bg-term {
+    font-size: 9px;
+  }
+
+  .bg-term:nth-child(even) {
+    display: none;
+  }
 }
 
 @media (max-width: 760px) {

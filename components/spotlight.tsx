@@ -5,12 +5,14 @@ import { ScrollReveal } from "@/components/scroll-reveal"
 import { BorderGlow } from "@/components/border-glow"
 import { SpotlightPreviewFacade } from "@/components/spotlight-preview-facade"
 import type { FeaturedProjectSummary } from "@/lib/types"
+import { BackgroundTerms } from "@/components/background-terms"
 
 export function Spotlight({ projects: initialProjects }: { projects?: FeaturedProjectSummary[] } = {}) {
   const projects = initialProjects || (getContent().featuredProject as FeaturedProjectSummary[])
 
   return (
     <section className="section" id="spotlight">
+      <BackgroundTerms terms={["repo", "merge", "fork", "diff", "build", "prod", "host", "cdn"]} />
       <div className="container-main">
         <ScrollReveal>
           <div className="section-heading">

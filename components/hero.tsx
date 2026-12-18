@@ -1,9 +1,11 @@
 import Image from "next/image"
 import Link from "next/link"
+import { BackgroundTerms } from "@/components/background-terms"
 
 export function Hero() {
   return (
     <section className="section pt-12 md:pt-16" id="home">
+      <BackgroundTerms hero />
       <div className="container-main grid grid-cols-[1.15fr_minmax(320px,0.85fr)] gap-14 items-center max-md:grid-cols-1 max-md:pt-4">
         <div>
           <div className="inline-flex items-center gap-2.5 mb-7">

@@ -1,6 +1,9 @@
+import { BackgroundTerms } from "@/components/background-terms"
+
 export function ResumeCTA() {
   return (
     <section className="section" id="resume">
+      <BackgroundTerms terms={["file", "json", "yaml", "env"]} />
       <div className="container-main">
         <div className="flex items-center justify-between gap-8 border border-[var(--color-line)] rounded-2xl bg-[var(--color-text)] text-[var(--color-bg)] p-8 md:p-10 max-md:flex-col max-md:items-start">
           <div>

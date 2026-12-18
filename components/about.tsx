@@ -1,11 +1,13 @@
 import { ScrollReveal } from "@/components/scroll-reveal"
 import { getContent } from "@/lib/content"
+import { BackgroundTerms } from "@/components/background-terms"
 
 export function About() {
   const content = getContent()
 
   return (
     <section className="section bg-[var(--color-surface-muted)]/72" id="about">
+      <BackgroundTerms terms={["ssh", "ssl", "tcp", "dns", "http", "tls", "udp", "vpn"]} />
       <div className="container-main grid grid-cols-[minmax(260px,0.75fr)_1.25fr] gap-12 items-start max-md:grid-cols-1">
         <ScrollReveal>
           <div className="section-heading">

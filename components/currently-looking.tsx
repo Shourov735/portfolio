@@ -1,9 +1,11 @@
 import Link from "next/link"
 import { ScrollReveal } from "@/components/scroll-reveal"
+import { BackgroundTerms } from "@/components/background-terms"
 
 export function CurrentlyLooking() {
   return (
     <section className="section py-8 md:py-12" id="opportunities">
+      <BackgroundTerms terms={["ops", "sync", "node", "edge"]} />
       <div className="container-main max-w-[860px]">
         <ScrollReveal>
           <div className="border border-[var(--color-primary)]/30 rounded-xl bg-gradient-to-r from-[var(--color-surface)] to-[var(--color-surface-muted)] p-6 md:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-6">

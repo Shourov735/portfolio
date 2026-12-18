@@ -1,11 +1,13 @@
 import { getContent } from "@/lib/content"
 import { ScrollReveal } from "@/components/scroll-reveal"
+import { BackgroundTerms } from "@/components/background-terms"
 
 export function NowLearning() {
   const items = getContent().now
 
   return (
     <section className="section py-10 md:py-14 bg-[var(--color-surface-muted)]/72" id="now">
+      <BackgroundTerms terms={["aws", "k8s", "pod", "cdn", "vm", "cloud", "ci", "cd"]} />
       <div className="container-main">
         <ScrollReveal>
           <div className="section-heading">

@@ -2,12 +2,14 @@ import { getContent } from "@/lib/content"
 import { ScrollReveal } from "@/components/scroll-reveal"
 import { SkillPill } from "@/components/skill-pill"
 import type { SkillGroup } from "@/lib/types"
+import { BackgroundTerms } from "@/components/background-terms"
 
 export function Skills({ groups: initialGroups }: { groups?: SkillGroup[] } = {}) {
   const groups = initialGroups || getContent().skills
 
   return (
     <section className="section" id="skills">
+      <BackgroundTerms terms={["class", "oop", "func", "obj", "lib", "pkg", "mod", "ide"]} />
       <div className="container-main">
         <ScrollReveal>
           <div className="section-heading">

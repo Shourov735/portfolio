@@ -8,6 +8,7 @@ import { FaGithub, FaLinkedin } from "react-icons/fa6"
 import { MdEmail } from "react-icons/md"
 import { FiAlertCircle, FiCheckCircle, FiLoader, FiWifiOff } from "react-icons/fi"
 import { useConnectivity } from "@/components/connectivity-banner"
+import { BackgroundTerms } from "@/components/background-terms"
 
 declare global {
   interface Window {
@@ -378,6 +379,7 @@ export function Contact() {
       className="section bg-gradient-to-br from-[var(--color-surface-muted)]/82 to-[var(--color-bg)]"
       id="contact"
     >
+      <BackgroundTerms terms={["api", "auth", "jwt", "key", "url", "ip", "port", "root"]} />
       <div className="container-main grid grid-cols-[0.85fr_1fr] gap-[42px] items-start max-md:grid-cols-1">
         <ScrollReveal>
           <div>

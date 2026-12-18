@@ -2,6 +2,7 @@ import Link from "next/link"
 import { ScrollReveal } from "@/components/scroll-reveal"
 import { PostCard } from "./post-card"
 import { getAllPosts } from "@/lib/blog"
+import { BackgroundTerms } from "@/components/background-terms"
 
 export async function LatestPosts() {
   const posts = (await getAllPosts()).slice(0, 3)
@@ -9,6 +10,7 @@ export async function LatestPosts() {
 
   return (
     <section className="section" id="writing" aria-labelledby="latest-posts-heading">
+      <BackgroundTerms terms={["prompt", "llm", "rag", "mcp", "bot", "gpu"]} />
       <div className="container-main">
         <ScrollReveal>
           <div className="flex items-end justify-between flex-wrap gap-6 mb-12">

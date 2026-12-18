@@ -2,12 +2,14 @@ import { getContent } from "@/lib/content"
 import { ScrollReveal } from "@/components/scroll-reveal"
 import { StatCounter } from "@/components/stat-counter"
 import type { Stat } from "@/lib/types"
+import { BackgroundTerms } from "@/components/background-terms"
 
 export function StatsBand({ stats: initialStats }: { stats?: Stat[] } = {}) {
   const stats = initialStats || getContent().stats
 
   return (
     <section className="section" aria-labelledby="stats-title">
+      <BackgroundTerms terms={["data", "core", "int", "loop", "bit", "byte"]} />
       <div className="container-main">
         <ScrollReveal>
           <div className="section-heading max-w-[640px]">

@@ -38,7 +38,7 @@ export function Spotlight({ projects: initialProjects }: { projects?: FeaturedPr
                       isReversed ? "lg:[&>*:first-child]:order-2" : ""
                     }`}
                   >
-                    {/* Visual Interactive Preview Column with Click-to-Launch Facade */}
+                    {/* Visual Interactive Preview Column */}
                     <div className="lg:col-span-6 relative overflow-hidden rounded-xl border border-[var(--color-line)] bg-[var(--color-surface-muted)] shadow-xs">
                       <SpotlightPreviewFacade title={project.title} category={project.category} />
                     </div>

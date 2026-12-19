@@ -112,7 +112,7 @@ export function Spotlight({ projects: initialProjects }: { projects?: FeaturedPr
                       </div>
 
                       <div className="flex flex-wrap items-center gap-3 pt-4 border-t border-[var(--color-line)]/70">
-                        <Link href={`/projects/${slug}`} className="btn-primary">
+                        <Link href={`/projects/${slug}`} className="btn-primary" aria-label={`Read the ${project.title} case study`}>
                           Read case study →
                         </Link>
 

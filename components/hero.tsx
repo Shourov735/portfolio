@@ -82,6 +82,7 @@ export function Hero() {
               width={400}
               height={400}
               priority
+              fetchPriority="high"
               sizes="(max-width: 768px) 82vw, 400px"
               className="relative w-[min(400px,82vw)] aspect-square object-cover rounded-full shadow-2xl"
             />

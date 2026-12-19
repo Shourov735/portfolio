@@ -19,16 +19,17 @@ export function StatsBand({ stats: initialStats }: { stats?: Stat[] } = {}) {
         </ScrollReveal>
         <dl className="grid grid-cols-2 md:grid-cols-4 gap-px bg-[var(--color-line)] border border-[var(--color-line)] rounded-xl overflow-hidden shadow-xs">
           {stats.map((stat) => (
-            <ScrollReveal key={stat.label}>
-              <div className="bg-[var(--color-surface)] p-6 md:p-7 h-full flex flex-col justify-between">
-                <dd className="font-display text-[clamp(2rem,4vw,3rem)] leading-none text-[var(--color-text)] tracking-tight tabular-nums">
-                  <StatCounter value={stat.value} />
-                </dd>
-                <dt className="text-[11px] font-mono uppercase tracking-[0.16em] text-[var(--color-muted)] mt-3">
-                  {stat.label}
-                </dt>
-              </div>
-            </ScrollReveal>
+            <div
+              key={stat.label}
+              className="bg-[var(--color-surface)] p-6 md:p-7 h-full flex flex-col justify-between"
+            >
+              <dt className="order-2 text-[11px] font-mono uppercase tracking-[0.16em] text-[var(--color-muted)] mt-3">
+                {stat.label}
+              </dt>
+              <dd className="order-1 font-display text-[clamp(2rem,4vw,3rem)] leading-none text-[var(--color-text)] tracking-tight tabular-nums">
+                <StatCounter value={stat.value} />
+              </dd>
+            </div>
           ))}
         </dl>
       </div>

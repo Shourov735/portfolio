@@ -399,7 +399,7 @@ export function Contact() {
                   rel={href.startsWith("http") ? "noreferrer" : undefined}
                   className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full border border-[var(--color-line)] bg-[var(--color-surface)] text-sm font-medium text-[var(--color-text)] hover:border-[var(--color-primary)] hover:text-[var(--color-primary-strong)] hover:bg-[var(--color-surface-hover)] transition-all duration-200 group shadow-sm"
                 >
-                  <Icon className="text-[var(--color-primary)] text-base shrink-0 transition-transform duration-200 group-hover:scale-110" />
+                  <Icon aria-hidden="true" focusable="false" className="text-[var(--color-primary)] text-base shrink-0 transition-transform duration-200 group-hover:scale-110" />
                   <span>{label}</span>
                 </a>
               ))}

@@ -123,7 +123,7 @@ export function Footer() {
                 rel={href.startsWith("http") ? "noopener noreferrer" : undefined}
                 className="text-[var(--color-muted)] hover:text-[var(--color-primary-strong)] transition-colors duration-150"
               >
-                <Icon size={16} />
+                <Icon size={16} aria-hidden="true" focusable="false" />
               </a>
             ))}
           </div>

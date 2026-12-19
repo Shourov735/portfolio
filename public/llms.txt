@@ -7,12 +7,12 @@
 - **Current Academic Program:** Bachelor of Science in Software Engineering (BSSE), 2024–Present
 - **Institution:** Institute of Information Technology (IIT), University of Dhaka (IIT DU), Bangladesh
 - **Location:** Dhaka & Gazipur, Bangladesh
-- **Official Website (Canonical):** https://mdshourov.vercel.app
-- **GitHub:** https://github.com/Shourov735
-- **LinkedIn:** https://linkedin.com/in/md-shourov-613934358
-- **Codeforces:** https://codeforces.com/profile/Shourov735
-- **LeetCode:** https://leetcode.com/u/Shourov735/
-- **YouTube:** https://www.youtube.com/@MD._SHOUROV_
+- **Official Website (Canonical):** [mdshourov.vercel.app](https://mdshourov.vercel.app)
+- **GitHub:** [github.com/Shourov735](https://github.com/Shourov735)
+- **LinkedIn:** [linkedin.com/in/md-shourov-613934358](https://linkedin.com/in/md-shourov-613934358)
+- **Codeforces:** [codeforces.com/profile/Shourov735](https://codeforces.com/profile/Shourov735)
+- **LeetCode:** [leetcode.com/u/Shourov735](https://leetcode.com/u/Shourov735/)
+- **YouTube:** [youtube.com/@MD._SHOUROV_](https://www.youtube.com/@MD._SHOUROV_)
 - **Email:** mdshourov735@gmail.com
 
 ## Current Roles & Leadership

@@ -40,9 +40,9 @@ export function ArvaanaVariantPreview() {
           <p className="text-[10px] font-mono tracking-[0.2em] uppercase text-[var(--color-accent)] font-bold">
             ARVAANA PARFUMS
           </p>
-          <h5 className="font-display text-sm md:text-base font-semibold text-[var(--color-text)]">
+          <p className="font-display text-sm md:text-base font-semibold text-[var(--color-text)]">
             Oud Noir · Extrait de Parfum
-          </h5>
+          </p>
         </div>
         <span className="text-[10px] font-mono uppercase tracking-wider px-2 py-0.5 rounded-full bg-[var(--color-accent)]/10 text-[var(--color-accent)] border border-[var(--color-accent)]/20 font-semibold">
           {variant.badge}

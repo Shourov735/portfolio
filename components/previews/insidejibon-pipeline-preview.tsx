@@ -94,7 +94,7 @@ export function InsideJibonPipelinePreview() {
                   <span>Step 0{idx + 1}</span>
                   <span className="text-[var(--color-primary-strong)] font-semibold">{n.tag}</span>
                 </div>
-                <p className="font-display text-xs md:text-sm font-semibold text-[var(--color-text)] truncate">
+                <p className="font-display text-[11px] md:text-[13px] leading-tight font-semibold text-[var(--color-text)]">
                   {n.label}
                 </p>
                 {isActive && (
@@ -118,9 +118,9 @@ export function InsideJibonPipelinePreview() {
         <div className="flex items-start justify-between gap-2">
           <div>
             <div className="flex items-center gap-2">
-              <h5 className="font-display text-sm font-bold text-[var(--color-text)]">
+              <p className="font-display text-sm font-bold text-[var(--color-text)]">
                 {selected.title}
-              </h5>
+              </p>
               <span className="text-[10px] font-mono text-[var(--color-accent)] font-medium">
                 {selected.subtitle}
               </span>

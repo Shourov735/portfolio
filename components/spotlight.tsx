@@ -122,6 +122,7 @@ export function Spotlight({ projects: initialProjects }: { projects?: FeaturedPr
                             href={link.url}
                             target="_blank"
                             rel="noopener noreferrer"
+                            aria-label={`${project.title} — ${link.label}`}
                             className="btn-ghost"
                           >
                             {link.label} ↗

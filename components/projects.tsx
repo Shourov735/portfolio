@@ -232,6 +232,7 @@ export function Projects({
                           href={link.url}
                           target="_blank"
                           rel="noopener noreferrer"
+                          aria-label={`${project.title} — ${link.label}`}
                           className="font-mono uppercase tracking-wider text-[var(--color-muted)] hover:text-[var(--color-text)] inline-flex items-center gap-0.5"
                         >
                           <span>{link.label === "Live Demo" ? "Live" : link.label}</span>

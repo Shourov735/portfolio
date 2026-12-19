@@ -219,6 +219,7 @@ export function Projects({
                   <div className="flex items-center justify-between gap-2 pt-4 mt-4 border-t border-[var(--color-line)] text-xs">
                     <Link
                       href={`/projects/${slug}`}
+                      aria-label={`${project.title} — ${isAlgorithmic ? "View Solutions" : isPR ? "PR Breakdown" : "Case Study"}`}
                       className="font-mono uppercase tracking-wider text-[var(--color-primary-strong)] hover:opacity-80 inline-flex items-center gap-1 font-semibold"
                     >
                       <span>{isAlgorithmic ? "View Solutions" : isPR ? "PR Breakdown" : "Case Study"}</span>
